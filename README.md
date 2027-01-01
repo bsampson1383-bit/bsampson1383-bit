@@ -17,6 +17,36 @@ I'm expanding my technical skill set through hands-on projects and continuous le
 ### 🎯 My Career Focus
 
 I'm working toward opportunities in Data Analytics, Business Analysis, Reporting, and Healthcare Operations Analytics, where I can combine my operational experience with data-driven problem-solving.
+## 🛒 1. Online Retail Data Cleaning & Quality Assessment
+
+**Tools:** Python | Pandas | NumPy | Jupyter Notebook
+
+- Analyzed the UCI Online Retail dataset containing 541,909 original records.
+- Identified missing values, duplicate records, and unusual transaction values.
+- Removed 5,268 exact duplicate records.
+- Standardized text formatting and corrected data types.
+- Preserved unusual transaction records for further investigation.
+
+[View Project →](https://github.com/bsampson1383-bit/online-retail-data-cleaning)
+
+### 📈 2. Employee Department Performance Analysis
+
+**Tools:** Data Analysis | Employee Performance | Department Reporting
+
+- Explored employee performance across departments.
+- Examined workforce data to identify potential performance trends.
+- Developed an analytical project focused on operational insights.
+
+[View Project →](https://github.com/bsampson1383-bit/employee-department-performance-analysis)
+
+---
+
+## 🌱 Current Learning & Development
+
+- Strengthening SQL skills through practical database exercises.
+- Developing Python data analysis projects.
+- Learning Microsoft Power BI and dashboard development.
+- Expanding knowledge of business intelligence and reporting.
 
 ### 🌱 Currently Growing
 
