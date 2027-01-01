@@ -1,4 +1,4 @@
-![Brittney Sampson - Data Analyst](github-banner.png)
+
 # 👋 Hi, I'm Brittney Sampson!
 
 ### Data Analyst | Healthcare Operations | Business Analytics
