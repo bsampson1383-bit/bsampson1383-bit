@@ -40,6 +40,18 @@ My background includes healthcare administration, patient coordination, and oper
 
 ## 🎯 Career Interests
 
+---
+
+## 📈 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bsampson1383-bit&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bsampson1383-bit&layout=compact&theme=default)
+
+---
+
+*Thanks for visiting my portfolio! I'm always learning, building, and exploring new ways to turn data into meaningful insights.*
+
 - Data Analyst
 - Junior Business Analyst
 - Healthcare Data Analyst
