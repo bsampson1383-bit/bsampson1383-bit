@@ -1,62 +1,28 @@
 
-# Hi, I'm Brittney! 👋
+# 👋 Hi, I'm Brittney Sampson!
 
-### Aspiring Data Analyst | Healthcare Operations | Business Analytics
+### Data Analyst | Healthcare Operations | Business Analytics
 
-I'm building my skills in data analytics, with an interest in using data to solve business problems, improve processes, and support better decision-making.
+I'm an aspiring Data Analyst with a professional background in healthcare administration, patient coordination, and operations.
 
-My background includes healthcare administration, patient coordination, and operations. I'm combining that experience with technical skills in data analysis.
+I enjoy using data to identify trends, uncover insights, improve workflows, and support better business decisions. My experience in healthcare operations has given me an understanding of how accurate data, efficient processes, and meaningful reporting contribute to organizational success.
 
-## 🛠️ Technical Skills
+I'm expanding my technical skill set through hands-on projects and continuous learning in:
 
 - **Data Analysis:** Excel, Python, SQL
 - **Databases:** PostgreSQL, MySQL
-- **Visualization:** Power BI, Tableau
-- **Other Skills:** Data Cleaning, Data Quality, Reporting, Business Analysis
+- **Data Visualization:** Power BI, Tableau
+- **Analytics:** Data Cleaning, Data Quality, Reporting, and Exploratory Data Analysis
 
+### 🎯 My Career Focus
 
+I'm working toward opportunities in Data Analytics, Business Analysis, Reporting, and Healthcare Operations Analytics, where I can combine my operational experience with data-driven problem-solving.
 
-## 📊 Featured Projects
+### 🌱 Currently Growing
 
-### 1. Online Retail Data Cleaning
-[View Project on GitHub](https://github.com/bsampson1383-bit/online-retail-data-cleaning)
+Building practical experience through portfolio projects, strengthening my SQL and Python skills, and developing interactive Power BI dashboards.
 
-- **Tools:** Python, Jupyter Notebook
-- **Dataset:** UCI Online Retail Dataset
-- **Focus:** Data cleaning, data quality assessment, and preparing transaction records for analysis.
-
-### 2. Employee Department Performance Analysis
-[View Project on GitHub](https://github.com/bsampson1383-bit/employee-department-performance-analysis)
-
-- **Focus:** Employee performance and department-level analysis.
-- **Goal:** Explore workforce data and identify useful business insights.
-
-## 🌱 Currently Learning
-
-- Advanced SQL
-- Microsoft Power BI
-- Data Visualization
-- Business Intelligence
-
-
-
-## 📈 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bsampson1383-bit&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bsampson1383-bit&layout=compact&theme=default)
-
----
-
-*Thanks for visiting my portfolio! I'm always learning, building, and exploring new ways to turn data into meaningful insights.*
-
-- Data Analyst
-- Junior Business Analyst
-- Healthcare Data Analyst
-- Operations Analyst
-- Reporting Analyst
-
-## 📫 Connect With Me
+### 📫 Let's Connect
 
 - **Email:** [bsampson1383@gmail.com](mailto:bsampson1383@gmail.com)
 - **GitHub:** [bsampson1383-bit](https://github.com/bsampson1383-bit)
