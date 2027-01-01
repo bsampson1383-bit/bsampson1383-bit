@@ -14,7 +14,6 @@ My background includes healthcare administration, patient coordination, and oper
 - **Visualization:** Power BI, Tableau
 - **Other Skills:** Data Cleaning, Data Quality, Reporting, Business Analysis
 
-## 📊 Featured Projects
 
 
 ## 📊 Featured Projects
