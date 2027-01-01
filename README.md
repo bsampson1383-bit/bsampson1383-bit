@@ -7,12 +7,32 @@ I'm an aspiring Data Analyst with a professional background in healthcare admini
 
 I enjoy using data to identify trends, uncover insights, improve workflows, and support better business decisions. My experience in healthcare operations has given me an understanding of how accurate data, efficient processes, and meaningful reporting contribute to organizational success.
 
-I'm expanding my technical skill set through hands-on projects and continuous learning in:
 
-- **Data Analysis:** Excel, Python, SQL
-- **Databases:** PostgreSQL, MySQL
-- **Data Visualization:** Power BI, Tableau
-- **Analytics:** Data Cleaning, Data Quality, Reporting, and Exploratory Data Analysis
+## 🛠️ Technical Skills
+
+### Programming & Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Data Analysis & Reporting
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### Data Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+### Business & Operations Analytics
+- Data Cleaning & Validation
+- Exploratory Data Analysis (EDA)
+- Data Quality Assessment
+- Operational Reporting
+- Process Improvement
+- Business Analysis
+- Performance Analysis
+
 
 ### 🎯 My Career Focus
 
