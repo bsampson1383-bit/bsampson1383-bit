@@ -16,14 +16,21 @@ My background includes healthcare administration, patient coordination, and oper
 
 ## 📊 Featured Projects
 
+
+## 📊 Featured Projects
+
 ### 1. Online Retail Data Cleaning
-- Python
-- Data cleaning and quality assessment
-- UCI Online Retail Dataset
+[View Project on GitHub](https://github.com/bsampson1383-bit/online-retail-data-cleaning)
+
+- **Tools:** Python, Jupyter Notebook
+- **Dataset:** UCI Online Retail Dataset
+- **Focus:** Data cleaning, data quality assessment, and preparing transaction records for analysis.
 
 ### 2. Employee Department Performance Analysis
-- Employee performance analysis
-- Department-level insights
+[View Project on GitHub](https://github.com/bsampson1383-bit/employee-department-performance-analysis)
+
+- **Focus:** Employee performance and department-level analysis.
+- **Goal:** Explore workforce data and identify useful business insights.
 
 ## 🌱 Currently Learning
 
