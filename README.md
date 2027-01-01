@@ -38,9 +38,7 @@ My background includes healthcare administration, patient coordination, and oper
 - Data Visualization
 - Business Intelligence
 
-## 🎯 Career Interests
 
----
 
 ## 📈 GitHub Activity
 
